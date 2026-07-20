@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:orientation="vertical"
+    android:background="#ff333333"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="5.0dip"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView
+        android:id="@id/fd_Icon1"
+        android:layout_width="40.0dip"
+        android:layout_height="40.0dip" />
+    <TextView
+        android:textStyle="bold"
+        android:id="@id/filename"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="5.0dip"
+        android:layout_marginTop="5.0dip"
+        android:text="@id/filename"
+        android:singleLine="true"
+        android:layout_toRightOf="@id/fd_Icon1" />
+    <TextView
+        android:id="@id/fileitems"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="10.0dip"
+        android:text="@id/fileitems"
+        android:layout_toRightOf="@id/fd_Icon1"
+        android:layout_below="@id/filename" />
+    <TextView
+        android:id="@id/filedate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="5.0dip"
+        android:text="@id/filedate"
+        android:layout_below="@id/filename"
+        android:layout_alignParentRight="true" />
+</RelativeLayout>

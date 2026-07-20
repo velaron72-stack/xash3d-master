@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="horizontal"
+    android:background="#ffffffff"
+    android:layout_width="fill_parent"
+    android:layout_height="64.0dip"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView
+        android:layout_gravity="center_vertical"
+        android:id="@id/status_image_21"
+        android:layout_width="48.0dip"
+        android:layout_height="48.0dip"
+        android:layout_marginLeft="8.0dip"
+        android:layout_marginRight="8.0dip"
+        android:src="@drawable/ic_launcher"
+        android:layout_weight="0.0" />
+    <TextView
+        android:textColor="#ff000000"
+        android:layout_gravity="center_vertical"
+        android:id="@id/status_text_21"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Xash3D"
+        android:singleLine="true"
+        android:layout_weight="90.0"
+        android:layout_alignParentTop="true" />
+    <Button
+        android:layout_gravity="center_vertical"
+        android:id="@id/status_exit_button_21"
+        android:layout_width="wrap_content"
+        android:layout_height="48.0dip"
+        android:layout_marginRight="8.0dip"
+        android:text="@string/exit"
+        android:layout_weight="0.0"
+        android:layout_alignParentLeft="true" />
+</LinearLayout>

@@ -1,0 +1,2 @@
+rootProject.name = "Xash3D-NG"
+include ':app'

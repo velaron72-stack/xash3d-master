@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:orientation="vertical"
+    android:id="@id/containerLayout"
+    android:background="#ff555555"
+    android:fitsSystemWindows="true"
+    android:clipToPadding="false"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout
+        android:id="@id/container"
+        android:paddingBottom="60.0dip"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+    <RelativeLayout
+        android:layout_gravity="bottom"
+        android:id="@id/buttonContainer"
+        android:background="#ff444444"
+        android:clipToPadding="false"
+        android:layout_width="fill_parent"
+        android:layout_height="60.0dip">
+        <Button
+            android:textColor="#ffffffff"
+            android:id="@id/prev"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/prev"
+            android:layout_alignParentLeft="true"
+            android:layout_centerVertical="true"
+            android:layout_alignParentStart="true"
+            style="@android:style/Widget.DeviceDefault.Button.Borderless" />
+        <Button
+            android:textColor="#ffffffff"
+            android:id="@id/next"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/finish"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:layout_alignParentEnd="true"
+            style="@android:style/Widget.DeviceDefault.Button.Borderless" />
+        <LinearLayout
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:id="@id/indicatorLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="fill_parent"
+            android:layout_centerInParent="true" />
+    </RelativeLayout>
+</FrameLayout>

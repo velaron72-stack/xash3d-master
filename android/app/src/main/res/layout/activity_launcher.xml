@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:id="@id/layout_shortcut"
+    android:background="#ff252525"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:weightSum="1.0"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView
+        android:textAppearance="?android:textAppearanceMedium"
+        android:textSize="25.0sp"
+        android:gravity="center_vertical"
+        android:id="@id/textView_tittle"
+        android:background="#ff555555"
+        android:layout_width="fill_parent"
+        android:layout_height="50.0dip"
+        android:layout_margin="5.0dip"
+        android:text="@string/launcher_name"
+        android:singleLine="true"
+        android:drawableLeft="@drawable/ic_launcher"
+        android:drawablePadding="10.0dip" />
+    <TabHost
+        android:id="@id/tabhost"
+        android:paddingLeft="5.0dip"
+        android:paddingTop="5.0dip"
+        android:paddingRight="5.0dip"
+        android:paddingBottom="5.0dip"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_weight="1.2">
+        <LinearLayout
+            android:orientation="vertical"
+            android:background="#ff555555"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent">
+            <TabWidget
+                android:id="@android:id/tabs"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:showDividers="middle" />
+            <ScrollView
+                android:id="@id/scrollView2"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent">
+                <FrameLayout
+                    android:id="@android:id/tabcontent"
+                    android:layout_width="fill_parent"
+                    android:layout_height="fill_parent">
+                    <LinearLayout
+                        android:orientation="vertical"
+                        android:id="@id/tab1"
+                        android:background="#ff333333"
+                        android:layout_width="fill_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="10.0dip"
+                        android:weightSum="0.6"
+                        android:text="@string/text_tab1">
+                        <TextView
+                            android:textAppearance="?android:textAppearanceMedium"
+                            android:textSize="20.0sp"
+                            android:gravity="center"
+                            android:id="@id/textView_path1"
+                            android:background="#ff444444"
+                            android:layout_width="fill_parent"
+                            android:layout_height="40.0dip"
+                            android:layout_marginLeft="10.0dip"
+                            android:layout_marginTop="10.0dip"
+                            android:layout_marginRight="10.0dip"
+                            android:layout_marginBottom="2.0dip"
+                            android:text="@string/text_res_tittle2" />
+                        <LinearLayout
+                            android:orientation="vertical"
+                            android:background="#ff444444"
+                            android:layout_width="fill_parent"
+                            android:layout_height="fill_parent"
+                            android:layout_margin="10.0dip"
+                            android:weightSum="1.0">
+                            <TextView
+                                android:textAppearance="?android:textAppearanceMedium"
+                                android:layout_width="fill_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="10.0dip"
+                                android:layout_marginTop="5.0dip"
+                                android:text="@string/volume" />
+                            <ToggleButton
+                                android:id="@id/useVolume"
+                                android:layout_width="fill_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="10.0dip"
+                                android:layout_marginTop="5.0dip"
+                                android:textOn="@string/use_volume"
+                                android:textOff="@string/no_volume"
+                                android:text="nothing" />
+                            <TextView
+                                android:textAppearance="?android:textAppearanceMedium"
+                                android:id="@id/textView_path"
+                                android:layout_width="fill_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="10.0dip"
+                                android:text="@string/text_res_path" />
+                            <Button
+                                android:layout_gravity="bottom"
+                                android:id="@id/button_select"
+                                android:layout_width="fill_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="10.0dip"
+                                android:layout_marginTop="5.0dip"
+                                android:text="@string/select_folder"
+                                android:onClick="selectFolder" />
+                            <Button
+                                android:id="@id/button_shortcut"
+                                android:layout_width="fill_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="10.0dip"
+                                android:text="@string/create_shortcut_button"
+                                android:onClick="createShortcut" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <LinearLayout
+                        android:orientation="vertical"
+                        android:id="@id/tab2"
+                        android:background="#ff333333"
+                        android:layout_width="fill_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="10.0dip"
+                        android:weightSum="0.6"
+                        android:text="@string/text_tab2">
+                        <TextView
+                            android:textAppearance="?android:textAppearanceMedium"
+                            android:textSize="20.0sp"
+                            android:gravity="center"
+                            android:id="@id/textView_path2"
+                            android:background="#ff444444"
+                            android:layout_width="fill_parent"
+                            android:layout_height="40.0dip"
+                            android:layout_marginLeft="10.0dip"
+                            android:layout_marginTop="10.0dip"
+                            android:layout_marginRight="10.0dip"
+                            android:layout_marginBottom="2.0dip"
+                            android:text="@string/text_res_tittle3" />
+                        <LinearLayout
+                            android:orientation="vertical"
+                            android:background="#ff444444"
+                            android:layout_width="fill_parent"
+                            android:layout_height="fill_parent"
+                            android:layout_margin="10.0dip"
+                            android:weightSum="1.0">
+                            <TextView
+                                android:textAppearance="?android:textAppearanceMedium"
+                                android:id="@id/textView_args"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="10.0dip"
+                                android:layout_marginTop="5.0dip"
+                                android:text="@string/cmd_args_text" />
+                            <EditText
+                                android:id="@id/cmdArgs"
+                                android:layout_width="fill_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="10.0dip"
+                                android:layout_marginTop="5.0dip" />
+                            <TextView
+                                android:textAppearance="?android:textAppearanceMedium"
+                                android:layout_width="fill_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="10.0dip"
+                                android:text="@string/text_res_path" />
+                            <LinearLayout
+                                android:orientation="horizontal"
+                                android:layout_width="fill_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="10.0dip"
+                                android:layout_marginTop="5.0dip"
+                                android:weightSum="1.0">
+                                <EditText
+                                    android:layout_gravity="center_vertical"
+                                    android:id="@id/cmd_path"
+                                    android:layout_width="0.0dip"
+                                    android:layout_height="wrap_content"
+                                    android:maxLines="1"
+                                    android:scrollHorizontally="true"
+                                    android:layout_weight="1.0"
+                                    android:inputType="text" />
+                                <Button
+                                    android:layout_gravity="center|right"
+                                    android:id="@id/cmd_path_select"
+                                    android:layout_width="40.0dip"
+                                    android:layout_height="wrap_content"
+                                    android:text="..."
+                                    android:onClick="selectFolder" />
+                            </LinearLayout>
+                            <ToggleButton
+                                android:id="@id/use_rodir"
+                                android:layout_width="fill_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="10.0dip"
+                                android:textOn="@string/use_rodir"
+                                android:textOff="@string/no_rodir" />
+                            <LinearLayout
+                                android:orientation="vertical"
+                                android:id="@id/rodir_settings"
+                                android:layout_width="fill_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="10.0dip"
+                                android:layout_marginTop="5.0dip"
+                                android:weightSum="1.0">
+                                <TextView
+                                    android:textAppearance="?android:textAppearanceMedium"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/text_res_rw_path" />
+                                <CheckBox
+                                    android:id="@id/use_rodir_auto"
+                                    android:layout_width="fill_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="5.0dip"
+                                    android:layout_marginBottom="10.0dip"
+                                    android:text="@string/use_rodir_auto" />
+                                <LinearLayout
+                                    android:orientation="horizontal"
+                                    android:layout_width="fill_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="5.0dip"
+                                    android:weightSum="1.0">
+                                    <EditText
+                                        android:layout_gravity="center_vertical"
+                                        android:id="@id/cmd_path_rw"
+                                        android:layout_width="0.0dip"
+                                        android:layout_height="wrap_content"
+                                        android:maxLines="1"
+                                        android:scrollHorizontally="true"
+                                        android:layout_weight="1.0"
+                                        android:inputType="text" />
+                                    <Button
+                                        android:layout_gravity="center|right"
+                                        android:id="@id/cmd_path_rw_select"
+                                        android:layout_width="40.0dip"
+                                        android:layout_height="wrap_content"
+                                        android:text="..."
+                                        android:onClick="selectRwFolder" />
+                                </LinearLayout>
+                            </LinearLayout>
+                            <LinearLayout
+                                android:orientation="horizontal"
+                                android:layout_width="fill_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="10.0dip"
+                                android:weightSum="1.0">
+                                <TextView
+                                    android:textAppearance="?android:textAppearanceMedium"
+                                    android:gravity="center_vertical"
+                                    android:id="@id/pixel_format"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="40.0dip"
+                                    android:text="@string/pixel_format" />
+                                <Spinner
+                                    android:layout_gravity="center|right"
+                                    android:id="@id/pixelSpinner"
+                                    android:layout_width="0.0dip"
+                                    android:layout_height="40.0dip"
+                                    android:layout_weight="1.0"
+                                    android:layout_alignBaseline="@id/pixel_format" />
+                            </LinearLayout>
+                            <ToggleButton
+                                android:id="@id/enableResizeWorkaround"
+                                android:layout_width="fill_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="10.0dip"
+                                android:textOn="@string/resize_on"
+                                android:textOff="@string/resize_off"
+                                android:text="enableResizeWorkaround" />
+                            <CheckBox
+                                android:id="@id/immersive_mode"
+                                android:layout_width="fill_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="10.0dip"
+                                android:text="@string/immersive_mode" />
+                            <CheckBox
+                                android:id="@id/resolution"
+                                android:layout_width="fill_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="10.0dip"
+                                android:text="@string/resolution" />
+                            <RadioGroup
+                                android:orientation="vertical"
+                                android:id="@id/scale_group"
+                                android:layout_width="fill_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_margin="10.0dip"
+                                android:weightSum="1.0">
+                                <TextView
+                                    android:textAppearance="@style/red_small_text"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_margin="10.0dip"
+                                    android:text="@string/resolution_mod_warn" />
+                                <TextView
+                                    android:textAppearance="?android:textAppearanceSmall"
+                                    android:id="@id/resolution_result"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_margin="10.0dip"
+                                    android:layout_marginTop="5.0dip" />
+                                <RadioButton
+                                    android:id="@id/resolution_scale_r"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/resolution_scale" />
+                                <EditText
+                                    android:id="@id/resolution_scale"
+                                    android:layout_width="fill_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_margin="10.0dip"
+                                    android:layout_marginTop="3.0dip"
+                                    android:numeric="decimal" />
+                                <RadioButton
+                                    android:id="@id/resolution_custom_r"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/resolution_custom" />
+                                <LinearLayout
+                                    android:orientation="horizontal"
+                                    android:layout_width="fill_parent"
+                                    android:layout_height="wrap_content"
+                                    android:weightSum="1.0">
+                                    <EditText
+                                        android:id="@id/resolution_width"
+                                        android:layout_width="100.0dip"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginLeft="5.0dip"
+                                        android:layout_marginTop="3.0dip"
+                                        android:layout_marginRight="3.0dip"
+                                        android:layout_marginBottom="5.0dip"
+                                        android:numeric="integer" />
+                                    <TextView
+                                        android:textAppearance="?android:textAppearanceSmall"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginTop="5.0dip"
+                                        android:layout_marginBottom="5.0dip"
+                                        android:text="x" />
+                                    <EditText
+                                        android:id="@id/resolution_height"
+                                        android:layout_width="100.0dip"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginLeft="3.0dip"
+                                        android:layout_marginTop="5.0dip"
+                                        android:layout_marginBottom="5.0dip"
+                                        android:numeric="integer" />
+                                </LinearLayout>
+                            </RadioGroup>
+                        </LinearLayout>
+                    </LinearLayout>
+                </FrameLayout>
+            </ScrollView>
+        </LinearLayout>
+    </TabHost>
+    <LinearLayout
+        android:layout_gravity="bottom"
+        android:orientation="horizontal"
+        android:background="#ff444444"
+        android:layout_width="fill_parent"
+        android:layout_height="50.0dip"
+        android:layout_marginBottom="-20.0dip">
+        <Button
+            android:layout_gravity="left"
+            android:id="@id/button_about"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/about_button"
+            android:onClick="aboutXash" />
+        <Button
+            android:id="@id/button_launch"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="0.0dip"
+            android:layout_column="6"
+            android:text="@string/launch_button"
+            android:layout_weight="0.87"
+            android:onClick="startXash" />
+    </LinearLayout>
+</LinearLayout>
