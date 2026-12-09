@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <plurals name="item_plurals">
-        <item quantity="other">%d folders</item>
-        <item quantity="zero">No folders</item>
-        <item quantity="one">%d folder</item>
-    </plurals>
-</resources>
